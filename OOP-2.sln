@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36511.14 d17.14
+VisualStudioVersion = 17.14.36511.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp18", "ConsoleApp18\ConsoleApp18.csproj", "{210226BC-139E-4529-A565-6EF580AB42AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{40B7A950-BF17-4CB2-93D0-410FDB6F06EB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{210226BC-139E-4529-A565-6EF580AB42AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{210226BC-139E-4529-A565-6EF580AB42AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{210226BC-139E-4529-A565-6EF580AB42AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40B7A950-BF17-4CB2-93D0-410FDB6F06EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40B7A950-BF17-4CB2-93D0-410FDB6F06EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40B7A950-BF17-4CB2-93D0-410FDB6F06EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40B7A950-BF17-4CB2-93D0-410FDB6F06EB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
